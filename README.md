@@ -34,4 +34,3 @@ Find more Information here: <a href="https://au2mator.com/premier-services/?utm_
 Feel free to add more Features and find/fix Bugs
 
 <a href="https://au2mator.com/?utm_source=github&utm_medium=social&utm_campaign=AD_DisableComputer&utm_content=Readme" target="_blank">www.au2mator.com</a>
-
